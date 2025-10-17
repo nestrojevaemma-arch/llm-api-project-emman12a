@@ -1,0 +1,28 @@
+Ben Carter
+Software Developer
+(987) 654-3210 | ben.carter@email.com | linkedin.com/in/bencarter
+
+Summary:
+A motivated Software Developer with 3 years of experience, primarily focused on Java development. Recently completed several personal projects in Python and is eager to transition into a Python-focused role. Strong understanding of object-oriented programming and database management.
+
+Experience:
+Corporate Systems Ltd. - Java Developer (2020 - Present)
+- Developed enterprise-level applications using Java and the Spring framework.
+- Wrote and maintained complex SQL queries for an Oracle database.
+- Collaborated in a large, agile team environment.
+
+Personal Projects (2022 - Present)
+- Built a personal blog application using Python and Flask.
+- Created a data analysis tool with Pandas and NumPy.
+- Experimented with creating a simple REST API using FastAPI.
+
+Skills:
+- Languages: Java (Expert), Python (Intermediate), SQL (Proficient)
+- Frameworks: Spring (Java), Flask (Python, basic)
+- Databases: Oracle, MySQL
+- Tools: Git, Maven
+- Other: Object-Oriented Programming, Agile
+
+Education:
+Bachelor of Science in Information Technology
+State University, 2020

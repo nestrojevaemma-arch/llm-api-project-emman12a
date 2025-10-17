@@ -1,0 +1,18 @@
+Anna Kowalska
+Senior Software Engineer
+anna.kowalska@email.com
+ | linkedin.com/in/annakowalska
+
+Summary:
+Senior Python Developer with 8+ years building scalable backend services (Django, Flask). Experienced in APIs, cloud deployment (AWS, Docker), and mentoring teams.
+
+Experience:
+
+Tech Solutions Inc. (2018–Present): Developed RESTful APIs, optimized PostgreSQL queries, deployed via AWS/Docker/Jenkins, mentored 3 juniors.
+
+Web Innovators LLC (2015–2018): Built backend for high-traffic e-commerce, integrated payment/shipping APIs.
+
+Skills: Python, SQL, Django, Flask, FastAPI, PostgreSQL, MySQL, Redis, Git, Docker, Kubernetes, Jenkins, AWS, RESTful APIs, TDD.
+
+Education:
+M.Sc. in Computer Science, University of Technology, 2015
